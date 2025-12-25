@@ -1,0 +1,7 @@
+[project]
+name = "ghw-aiml-mcp"
+version = "0.1.0"
+description = "MCP tutorial during GHW(AIML)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
